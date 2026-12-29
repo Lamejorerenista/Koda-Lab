@@ -22,4 +22,22 @@ Navegación por categorías y secciones: acceso rápido a las áreas de anime, K
 Plantillas dinámicas y estilos personalizados: renderizado de datos en HTML con hojas de estilo CSS para mantener una estética consistente.
 
 Escalabilidad base: estructura lista para incorporar búsqueda, filtros, autenticación de usuarios o panel administrativo.
+---
 
+## 3. Arquitectura Cliente-Servidor
+
+El proyecto utiliza una arquitectura Cliente-Servidor en la que el navegador web se comunica con el servidor Django mediante solicitudes HTTP (GET y POST).
+
+Django procesa las solicitudes mediante sus URLs y vistas, consulta o actualiza la información utilizando el ORM y la base de datos, y devuelve una respuesta al navegador.
+
+![Arquitectura Cliente-Servidor](Diagramas/Arquitectura_Cliente_Servidor.jpeg)
+
+## 4. Arquitectura MVT (Model-View-Template)
+
+El proyecto implementa el patrón arquitectónico MVT de Django, compuesto por tres elementos principales:
+
+- **Model:** define la estructura de los datos y permite interactuar con la base de datos mediante el ORM.
+- **View:** recibe las solicitudes, ejecuta la lógica del proyecto y obtiene los datos necesarios.
+- **Template:** presenta la información mediante páginas HTML dinámicas.
+
+![Arquitectura MVT](Diagramas/Patron_MVT.jpeg)
