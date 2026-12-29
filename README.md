@@ -24,7 +24,7 @@ Plantillas dinámicas y estilos personalizados: renderizado de datos en HTML con
 Escalabilidad base: estructura lista para incorporar búsqueda, filtros, autenticación de usuarios o panel administrativo.
 ## 3. Arquitectura Cliente-Servidor
 
-![Arquitectura Cliente-Servidor](Diagramas/cliente-servidor.png)
+![Arquitectura_Cliente_Servidor](Diagramas/cliente_servidor.png)
 
 ## 4. Arquitectura MVT
 
