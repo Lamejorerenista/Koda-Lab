@@ -22,10 +22,4 @@ Navegación por categorías y secciones: acceso rápido a las áreas de anime, K
 Plantillas dinámicas y estilos personalizados: renderizado de datos en HTML con hojas de estilo CSS para mantener una estética consistente.
 
 Escalabilidad base: estructura lista para incorporar búsqueda, filtros, autenticación de usuarios o panel administrativo.
-## 3. Arquitectura Cliente-Servidor
 
-![Arquitectura_Cliente_Servidor](Diagramas/cliente_servidor.png)
-
-## 4. Arquitectura MVT
-
-![Arquitectura MVT](Diagramas/arquitectura-mvt.png)
